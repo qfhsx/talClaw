@@ -1,0 +1,2 @@
+[console_scripts]
+talclaw = talclaw.cli:main

@@ -1,0 +1,17 @@
+{
+  "name": "tech-dashboard",
+  "version": "1.0.0",
+  "description": "TechVision MCP Server",
+  "type": "module",
+  "scripts": {
+    "mcp": "tsx mcp-server.ts",
+    "build": "tsc"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0"
+  },
+  "devDependencies": {
+    "tsx": "^4.22.4",
+    "typescript": "^6.0.3"
+  }
+}
